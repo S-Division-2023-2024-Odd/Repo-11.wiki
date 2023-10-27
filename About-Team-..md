@@ -4,4 +4,4 @@
 |Arpita Alagur|Arpitaalagur|01fe23bee111@kletech.ac.in|01FE23BEE111|Singing , reading books , drawing |
 |Ranjita |ranjitagudi28|01fe23bee110@kletech.ac.in|01FE23BEE110|Dancing | 
 |Prasanna Gundagavi|Prasanna361|01fe23bec361@kletech.ac.in|01FE23BEC316|Playing cricket | 
-|Kiranakumar Shivanagi|kiranakumarshivanagi|01fe23bec359@kletech.ac.in|01FE23BEC359|Sports, reading novels ,acting | 
+|Kiranakumar Shivanagi|kiranakumarshivanagi|01fe23bec359@kletech.ac.in|01FE23BEC359|Sports, reading novels ,acting ,travelling | 
